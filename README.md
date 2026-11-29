@@ -22,3 +22,7 @@ APK: `app/build/outputs/apk/debug/app-debug.apk`. Paket: `dev.matepad.saat`. And
 ## Cihazda doğrulananlar ve sınırlar
 
 v0.8, Huawei MatePad 11.5 (TXZ-W09, HarmonyOS 4.3.0) üzerinde kuruldu. Önceki v0.5 cihaz testinde kronometre bildirimindeki **Durdur** ve **Sıfırla** çalıştı; kilit ekranında kronometre kartı ve canlı süre göründü, ancak Huawei’nin kilit ekranında bu iki düğme görünmedi. Pil tasarrufu, yeniden başlatma ve zorla durdurma ayrı senaryolardır. Kendi cihazınızda test etmeden uygulamayı kritik alarmlar için kullanmayın.
+
+## Lisans
+
+Bu deponun özgün yazılımı ve belgeleri [MIT Lisansı](LICENSE) ile yayımlanır. Üçüncü taraf bağımlılıkları kendi lisanslarına tabidir. Depo dışındaki tanıtım görselleri ve üçüncü taraf markaları bu lisansın kapsamına girmez.

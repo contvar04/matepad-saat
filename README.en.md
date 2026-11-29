@@ -22,3 +22,7 @@ APK: `app/build/outputs/apk/debug/app-debug.apk`. Package: `dev.matepad.saat`. T
 ## Device tests and limitations
 
 v0.8 was installed on a Huawei MatePad 11.5 (TXZ-W09, HarmonyOS 4.3.0). In earlier v0.5 device tests, the stopwatch **Stop** and **Reset** actions worked in the notification shade. The lock screen showed the live stopwatch card but did not show those two actions. Battery saver, reboot, and force stop are separate scenarios. Test on your own device before relying on the app for important alarms.
+
+## License
+
+The original software and documentation in this repository are available under the [MIT License](LICENSE). Third-party dependencies retain their own licenses. Promotional images outside the repository and third-party trademarks are not covered by this license.
