@@ -2,6 +2,8 @@
 
 [English](README.en.md)
 
+![MatePad Saat v0.8: Dünya Saati ve Kronometre ekranları](docs/assets/matepad-saat-v08-kapak.png)
+
 Huawei MatePad için Kotlin ve Jetpack Compose ile geliştirilmiş çevrimdışı saat uygulaması. Dünya Saati, Alarm, Kronometre ve Zamanlayıcı aynı uygulamada yer alır. Bu bağımsız proje Huawei veya Apple tarafından yayımlanmamıştır.
 
 - Dünya Saati: şehir listesi ve stilize dünya haritası.
@@ -25,4 +27,4 @@ v0.8, Huawei MatePad 11.5 (TXZ-W09, HarmonyOS 4.3.0) üzerinde kuruldu. Önceki 
 
 ## Lisans
 
-Bu deponun özgün yazılımı ve belgeleri [MIT Lisansı](LICENSE) ile yayımlanır. Üçüncü taraf bağımlılıkları kendi lisanslarına tabidir. Depo dışındaki tanıtım görselleri ve üçüncü taraf markaları bu lisansın kapsamına girmez.
+Bu deponun özgün yazılımı ve belgeleri [MIT Lisansı](LICENSE) ile yayımlanır. Üçüncü taraf bağımlılıkları kendi lisanslarına tabidir. Tanıtım görselleri (bu sayfadaki kapak dahil) ve üçüncü taraf markaları bu lisansın kapsamına girmez.

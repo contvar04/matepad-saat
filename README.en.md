@@ -2,6 +2,8 @@
 
 [Türkçe](README.md)
 
+![MatePad Saat v0.8: World Clock and Stopwatch screens](docs/assets/matepad-saat-v08-kapak.png)
+
 An offline clock app for Huawei MatePad, built with Kotlin and Jetpack Compose. It includes World Clock, Alarm, Stopwatch, and Timer. This is an independent project, not published by Huawei or Apple.
 
 - World Clock: city list and a stylized world map.
@@ -25,4 +27,4 @@ v0.8 was installed on a Huawei MatePad 11.5 (TXZ-W09, HarmonyOS 4.3.0). In earli
 
 ## License
 
-The original software and documentation in this repository are available under the [MIT License](LICENSE). Third-party dependencies retain their own licenses. Promotional images outside the repository and third-party trademarks are not covered by this license.
+The original software and documentation in this repository are available under the [MIT License](LICENSE). Third-party dependencies retain their own licenses. Promotional images (including the cover on this page) and third-party trademarks are not covered by this license.
