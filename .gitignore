@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+.env
+.env.*
+*.apk
+*.aab
+*.jks
+*.keystore
+*.log
+/teslim/
+/tasarim/
+/spikes/
+/.work-*
